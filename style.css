@@ -1,0 +1,972 @@
+/* ======================================================
+   GLOBAL
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/* ======================================================
+   HOMEPAGE
+====================================================== */
+
+.homepage{
+
+    background-image:url(back2.jpg);
+
+    background-size:cover;
+
+    background-repeat:repeat-y;
+
+    background-position:center top;
+
+    background-color:#f4eee6;
+
+    min-height:100vh;
+
+    margin:0;
+
+}
+
+
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.home{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:120px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(41,37,37,0.08);
+
+    color:rgb(234,123,92);
+
+    z-index:1000;
+}
+
+.home h1{
+
+    font-family:"Playfair Display",serif;
+    font-size:34px;
+    margin-bottom:5px;
+}
+
+.home h3{
+
+    font-family:"Playfair Display",serif;
+    font-size:18px;
+    font-weight:400;
+}
+
+/* ======================================================
+   MAIN HEADING
+====================================================== */
+
+.heading{
+
+    margin-top:170px;
+
+    text-align:center;
+
+    color:rgb(234,123,92);
+
+}
+
+.heading h2{
+
+    font-size:32px;
+
+    font-family:"Playfair Display",serif;
+
+}
+/* ======================================================
+   COLLECTION
+====================================================== */
+
+.collection{
+
+    width:100%;
+
+    margin:50px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ======================================================
+   CARDS
+====================================================== */
+
+.cards{
+
+    width:220px;
+    height:320px;
+
+    background-image:url(cards.jpg);
+    background-size:cover;
+    background-position:center;
+
+    border-radius:12px;
+
+    border:2px solid white;
+
+    color:black;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+/* ======================================================
+   CARD TITLE
+====================================================== */
+
+.cards h4{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-family:"Tiro Devanagari Marathi",serif;
+
+}
+
+/* ======================================================
+   CARD DESCRIPTION
+====================================================== */
+
+.cards p{
+
+    margin-top:35px;
+
+    padding:0 15px;
+
+    text-align:center;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    font-family:"Noto Serif Devanagari",serif;
+
+}
+
+/* ======================================================
+   CARD BUTTON
+====================================================== */
+
+.cards button{
+
+    margin-top:auto;
+
+    margin-bottom:20px;
+
+    width:85%;
+
+    height:35px;
+
+    background:rgb(234,123,92);
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-family:"Poppins",sans-serif;
+
+    transition:.3s;
+
+}
+
+.cards button:hover{
+
+    background:#d96b47;
+
+}
+
+/* ======================================================
+   CARD HOVER
+====================================================== */
+
+.cards:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+
+}
+/* ======================================================
+   FEEDBACK SECTION
+====================================================== */
+
+.feedback{
+
+    width:100%;
+
+    max-width:900px;
+
+    margin:60px auto;
+
+    padding:20px;
+
+    text-align:center;
+
+    color:black;
+
+}
+
+.feedback h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+    color:#5B3A29;
+
+}
+
+.feedback p{
+
+    font-family:"Poppins",sans-serif;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+.feedback textarea{
+
+    width:100%;
+
+    max-width:600px;
+
+    height:120px;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+    resize:none;
+
+    font-family:"Poppins",sans-serif;
+
+    font-size:15px;
+
+}
+
+.feedback button{
+
+    margin-top:20px;
+
+    width:180px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:rgb(234,123,92);
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    font-family:"Poppins",sans-serif;
+
+    transition:.3s;
+
+}
+
+.feedback button:hover{
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.footer{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    width:100%;
+
+    padding:30px 20px;
+
+    gap:25px;
+
+    margin-top:40px;
+}
+
+.contact,
+.about{
+    width:100%;
+    max-width:350px;
+}
+
+.footer h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:28px;
+
+    color:#5B3A29;
+
+    margin-bottom:12px;
+
+}
+
+.footer p{
+
+    font-family:"Poppins",sans-serif;
+
+    line-height:1.9;
+
+    color:black;
+
+}
+
+.footer a{
+
+    text-decoration:none;
+
+    color:#A66A4C;
+
+}
+
+.footer a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ======================================================
+   COPYRIGHT
+====================================================== */
+
+.copyright{
+    width:100%;
+
+    padding:20px 20px 60px;
+
+    text-align:center;
+}
+
+.copyright p{
+    font-size:13px;
+    line-height:1.8;
+}
+.poem{
+
+    background-image:url(poems/poemback.png);
+
+    background-repeat:repeat-y;
+
+    background-size:100% auto;
+
+    background-position:top center;
+
+    background-color:#f8efe6;
+
+    min-height:100vh;
+
+    margin:0;
+
+    padding-bottom:40px;
+
+}
+/* ==========================
+   BACK BUTTON
+========================== */
+
+.back-button{
+
+    display:block;
+
+    width:500px;
+    max-width:92%;
+
+    margin:25px auto 12px auto;
+
+    text-align:right;
+
+    text-decoration:none;
+
+    color:#5B3A29;
+
+    font-size:18px;
+
+    font-family:"Poppins",sans-serif;
+
+}
+.back-button:hover{
+    color:#A66A4C;
+}
+
+/* ==========================
+   NEXT BUTTON
+========================== */
+
+.nextbtn{
+
+    display:block;
+
+    width:500px;
+    max-width:92%;
+
+    margin:12px auto 40px auto;
+
+    text-align:right;
+
+    text-decoration:none;
+
+    color:#5B3A29;
+
+    font-size:18px;
+
+    font-family:"Poppins",sans-serif;
+
+}
+.nextbtn:hover{
+    color:#A66A4C;
+}
+/* ======================================================
+   POEM CARD
+====================================================== */
+
+.poem1,
+.poem2,
+.poem3{
+
+    width:500px;
+    max-width:92%;
+
+    margin:80px auto 0;
+
+    background-image:url(poems/poempage.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    background-color:white;
+
+    border:2px solid rgb(245,245,222);
+    border-radius:10px;
+
+    color:#2E2A27;
+
+    min-height:600px;
+    height:auto;
+
+    padding:30px 25px 50px;
+
+    position:relative;
+
+}
+
+/* ======================================================
+   DATE
+====================================================== */
+
+.poem1 h5,
+.poem2 h5,
+.poem3 h5{
+
+    text-align:right;
+
+    font-size:15px;
+
+    color:#7A6B61;
+
+    font-style:italic;
+
+    font-family:"Noto Serif Devanagari",serif;
+
+    margin-bottom:15px;
+
+}
+
+/* ======================================================
+   TITLE
+====================================================== */
+
+.poem1 h3,
+.poem2 h3,
+.poem3 h3{
+
+    text-align:center;
+
+    font-size:24px;
+
+    font-family:"Tiro Devanagari Marathi",serif;
+
+    color:#5B3A29;
+
+    margin-bottom:25px;
+
+}
+
+/* ======================================================
+   POEM
+====================================================== */
+
+.poem1 p,
+.poem2 p,
+.poem3 p{
+
+    text-align:center;
+
+    font-size:17px;
+
+    line-height:2;
+
+    font-family:"Noto Serif Devanagari",serif;
+
+    color:#2E2A27;
+
+}
+
+/* ======================================================
+   AUTHOR
+====================================================== */
+
+.poem1 h4,
+.poem2 h4,
+.poem3 h4{
+
+    text-align:right;
+
+    margin-top:35px;
+
+    font-size:16px;
+
+    color:#7A5C4D;
+
+    font-style:italic;
+
+    font-family:"Poppins",sans-serif;
+
+}
+/*==========================
+SUCCESS POPUP
+===========================*/
+
+.success-popup{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.35);
+
+backdrop-filter:blur(8px);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.35s;
+
+z-index:999;
+}
+
+.success-popup.show{
+
+opacity:1;
+
+visibility:visible;
+
+}
+
+.popup-card{
+
+background:white;
+
+width:320px;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+transform:scale(.8);
+
+transition:.35s;
+
+}
+
+.success-popup.show .popup-card{
+
+transform:scale(1);
+
+}
+
+.tick{
+
+width:70px;
+height:70px;
+
+margin:auto;
+
+border-radius:50%;
+
+background:#3CB371;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:38px;
+
+color:white;
+
+margin-bottom:20px;
+
+}
+
+.popup-card h2{
+
+margin-bottom:10px;
+
+color:#5B3A29;
+
+font-family:"Playfair Display",serif;
+
+}
+
+.popup-card p{
+
+font-family:"Poppins",sans-serif;
+
+color:#555;
+
+line-height:1.6;
+
+}
+
+/* ======================================================
+   RESPONSIVE DESIGN
+====================================================== */
+
+@media screen and (max-width:768px){
+
+/* ================= HEADER ================= */
+
+.home{
+
+    height:100px;
+    padding:15px;
+
+}
+
+.home h1{
+
+    font-size:28px;
+
+}
+
+.home h3{
+
+    font-size:15px;
+
+}
+
+.heading{
+
+    margin-top:140px;
+
+}
+
+.heading h2{
+
+    font-size:24px;
+
+}
+
+/* ================= COLLECTION ================= */
+
+.collection{
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:25px;
+
+    margin:40px auto;
+
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+
+    width:90%;
+
+    max-width:280px;
+
+    height:320px;
+
+}
+
+.cards:hover{
+
+    transform:none;
+
+}
+
+.cards h4{
+
+    font-size:18px;
+
+}
+
+.cards p{
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+.cards button{
+
+    width:85%;
+
+    height:38px;
+
+}
+
+/* ================= FEEDBACK ================= */
+
+.feedback{
+
+    width:100%;
+
+    margin:50px auto;
+
+    padding:15px;
+
+}
+
+.feedback h3{
+
+    font-size:24px;
+
+}
+
+.feedback p{
+
+    font-size:15px;
+
+}
+
+.feedback textarea{
+
+    width:100%;
+
+    max-width:100%;
+
+}
+
+.feedback button{
+
+    width:180px;
+
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    gap:40px;
+
+    padding:30px 20px;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+.contact,
+.about{
+
+    width:100%;
+
+    max-width:350px;
+
+}
+
+.footer h3{
+
+    font-size:24px;
+
+}
+
+.footer p{
+
+    font-size:15px;
+
+}
+
+.footer a{
+
+    word-break:break-word;
+
+}
+
+/* ================= COPYRIGHT ================= */
+
+.copyright{
+
+    padding:20px;
+
+}
+
+.copyright p{
+
+    font-size:13px;
+
+}
+
+/* ================= POEMS ================= */
+
+.back-button,
+.nextbtn{
+
+    width:92%;
+
+    font-size:15px;
+
+}
+
+.back-button{
+
+    margin:15px auto 8px auto;
+
+}
+
+.nextbtn{
+
+    margin:10px auto 25px auto;
+
+}
+.poem1,
+.poem2,
+.poem3{
+
+    width:92%;
+
+    margin:40px auto 0;
+
+    padding:20px;
+
+    min-height:auto;
+
+}
+
+.poem1 h3,
+.poem2 h3,
+.poem3 h3{
+
+    font-size:22px;
+
+}
+
+.poem1 p,
+.poem2 p,
+.poem3 p{
+
+    font-size:15px;
+
+    line-height:1.9;
+
+}
+
+.poem1 h4,
+.poem2 h4,
+.poem3 h4,
+
+.poem1 h5,
+.poem2 h5,
+.poem3 h5{
+
+    font-size:14px;
+
+}
+
+}
